@@ -17,7 +17,7 @@
 |**hooks.remove**                                 |                                                                                    |
 |**hooks.remote**                                 |                                                                                    |
 
-# Hooks managed by inputs.c
+# Hooks managed by hooks.c
 | Name | Description                | Callbacks |
 | :--: | -------------------------- | --------- |
 |Think |Runs each time hooks are ran|           |
