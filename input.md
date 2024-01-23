@@ -1,12 +1,12 @@
 # C functions
 | Function      | Description                                             |
 | :-----------: | ------------------------------------------------------- |
-|getKey(int key)|Gets key state                                           |
+|**getKey**(int key)|Gets key state                                           |
 
 # LUA functions
 | Function      | Description                                             |
 | :-----------: | ------------------------------------------------------- |
-|getKey(int key)|Gets key state                                           |
+|**getKey**(int key)|Gets key state                                           |
 
 # Hooks managed by inputs.c
 | Name        | Description                    | Callbacks |
